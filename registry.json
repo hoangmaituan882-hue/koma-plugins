@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-27T08:00:00Z",
+  "plugins": [
+    {
+      "id": "day0",
+      "kind": "companion",
+      "name": "Day0",
+      "version": "1.2.0",
+      "repo": "hoangmaituan882-hue/Day0",
+      "exeName": "day0.exe",
+      "assetName": "day0-windows-x86_64.zip",
+      "icon": "calendar",
+      "accent": "#f26b1d",
+      "techStack": "Rust · Native GPUI 0.3 · Direct3D 11",
+      "memoryFootprint": "~1–2 MB idle / ~85 MB peak",
+      "description": "纯 Rust GPU 原生极简日历与待办工作台，支持 0ms 离线自然语言排程与双向弹簧缩放，并可只读直连 Koma 屏幕时间在日历中对照复盘。",
+      "downloadSizeHint": 10422316,
+      "platforms": {
+        "windows-x86_64": {
+          "exeName": "day0.exe",
+          "assetName": "day0-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/hoangmaituan882-hue/Day0/releases/download/v1.2.0/day0-windows-x86_64.zip",
+          "sizeBytes": 10422316,
+          "sha256": "88a4826027f2a6474f2b92a253733a0bf9df9d227ce7dbabc031601562593bdd"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Day0 日历",
+          "description": "纯 Rust GPU 原生极简日历与待办工作台，支持 0ms 离线自然语言排程与双向弹簧缩放，并可只读直连 Koma 屏幕时间在日历中对照复盘。"
+        },
+        "en-US": {
+          "name": "Day0 Calendar",
+          "description": "Native Rust + GPUI minimalist calendar and task workspace with 0ms offline natural-language scheduling, spring zoom, and read-only Koma Screen Time overlay."
+        },
+        "ja-JP": {
+          "name": "Day0 カレンダー",
+          "description": "純 Rust + GPUI ネイティブ描画のミニマルなカレンダー＆タスクワークスペース。0ms オフライン自然言語登録と Koma スクリーンタイム連携に対応。"
+        }
+      }
+    },
+    {
+      "id": "ftop-win",
+      "kind": "companion",
+      "name": "ftop-win",
+      "version": "0.1.0",
+      "repo": "hoangmaituan882-hue/ftop-win",
+      "exeName": "ftop-win.exe",
+      "assetName": "ftop-win-windows-x86_64.zip",
+      "icon": "gauge",
+      "accent": "#34c759",
+      "techStack": "Go · MyGo · Direct3D 11 Native GPU",
+      "memoryFootprint": "~15–24 MB",
+      "description": "纯 Go + Native GPU 渲染的极轻桌面悬浮监视窗，实时展示 CPU / GPU / 内存 / 磁盘与网络速率，零 WebView 开销。",
+      "downloadSizeHint": 32420180,
+      "platforms": {
+        "windows-x86_64": {
+          "exeName": "ftop-win.exe",
+          "assetName": "ftop-win-windows-x86_64.zip",
+          "sizeBytes": 32420180
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "ftop-win 系统监视器",
+          "description": "纯 Go + Native GPU 渲染的极轻桌面悬浮监视窗，实时展示 CPU / GPU / 内存 / 磁盘与网络速率，零 WebView 开销。"
+        },
+        "en-US": {
+          "name": "ftop-win System Monitor",
+          "description": "Ultra-light Go + Native GPU floating desktop system monitor displaying real-time CPU, GPU, memory, disk, and network rates with zero WebView overhead."
+        },
+        "ja-JP": {
+          "name": "ftop-win システムモニター",
+          "description": "純 Go + Native GPU 描画の超軽量フローティングシステムモニター。CPU / GPU / メモリ / ディスク / ネットワーク速度をリアルタイム表示。"
+        }
+      }
+    },
+    {
+      "id": "orbit",
+      "kind": "companion",
+      "name": "Orbit",
+      "version": "0.1.0",
+      "repo": "hoangmaituan882-hue/Orbit",
+      "exeName": "orbit.exe",
+      "assetName": "orbit-windows-x86_64.zip",
+      "icon": "orbit",
+      "accent": "#2563eb",
+      "techStack": "Rust · Direct2D / DirectComposition Native GPU",
+      "memoryFootprint": "~1–18 MB (Idle < 1 MB)",
+      "description": "极致轻量的中键多级径向轮盘与全能拼音秒搜伴侣插件，支持 Kando 连划手势、常用软件/游戏海报墙/常用网站，以及零开销只读直连 Koma 剪贴板、便签与识字检索。",
+      "downloadSizeHint": 1244133,
+      "platforms": {
+        "windows-x86_64": {
+          "exeName": "orbit.exe",
+          "assetName": "orbit-windows-x86_64.zip",
+          "downloadUrl": "https://github.com/hoangmaituan882-hue/Orbit/releases/download/v0.1.0/orbit-windows-x86_64.zip",
+          "sizeBytes": 1244133,
+          "sha256": "7431eae4cc705cd819a57b17af1143fd7052ecc6a00acaa5eb8eb0b424fee5ba"
+        }
+      },
+      "i18n": {
+        "zh-CN": {
+          "name": "Orbit 轮盘与秒搜",
+          "description": "极致轻量的中键多级径向轮盘与全能拼音秒搜伴侣插件，支持 Kando 连划手势、常用软件/游戏海报墙/常用网站，以及零开销只读直连 Koma 剪贴板、便签与识字检索。"
+        },
+        "en-US": {
+          "name": "Orbit Radial & Search",
+          "description": "Ultra-lightweight radial gesture wheel and instant launcher companion with Kando gestures, app/game/web walls, and zero-overhead read-only Koma search."
+        },
+        "ja-JP": {
+          "name": "Orbit ラジアル＆検索",
+          "description": "中クリック多段ラジアルメニュー＆瞬時検索コンパニオン。Kando 連続ジェスチャーと Koma 履歴のゼロオーバーヘッド検索に対応。"
+        }
+      }
+    }
+  ]
+}
